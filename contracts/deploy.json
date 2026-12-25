@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "FreshFund4244",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
